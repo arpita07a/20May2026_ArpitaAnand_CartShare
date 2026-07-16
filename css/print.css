@@ -1,0 +1,63 @@
+
+
+@media print {
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .navbar,
+    footer,
+    .no-print,
+    button,
+    .btn {
+        display: none !important;
+    }
+
+    .receipt-box {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    table,
+    th,
+    td {
+        border: 1px solid black;
+    }
+
+    th,
+    td {
+        padding: 10px;
+        text-align: center;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 {
+        color: black;
+    }
+
+    ul {
+        list-style: none;
+        padding-left: 0;
+    }
+
+    .list-group-item {
+        border: 1px solid black;
+        margin-bottom: 5px;
+    }
+
+    @page {
+        margin: 1cm;
+    }
+}
